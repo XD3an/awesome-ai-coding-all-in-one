@@ -91,6 +91,7 @@ git clone --recurse-submodules https://github.com/XD3an/awesome-ai-coding-all-in
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)：Reference MCP servers
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)：Curated list of MCP servers
 - [container-use](https://github.com/dagger/container-use)：Containerized environments for coding agents
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)：MIT-licensed hosted MCP servers (keyless docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) for virtual cards, 150+ country travel eSIMs, gift cards, and KYT screening with zero crypto-withdrawal endpoints
 
 ## Agent Configuration Standards
 
