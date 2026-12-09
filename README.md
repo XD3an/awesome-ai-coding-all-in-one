@@ -85,6 +85,7 @@ git clone --recurse-submodules https://github.com/XD3an/awesome-ai-coding-all-in
 
 - [spec-kit](https://github.com/github/spec-kit)：GitHub's toolkit for spec-driven development
 - [Task Master](https://github.com/eyaltoledano/claude-task-master)：Task management for AI coding tools
+- [ProPR](https://github.com/integry/propr)：Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 
 ## Model Context Protocol (MCP)
 
