@@ -91,6 +91,7 @@ git clone --recurse-submodules https://github.com/XD3an/awesome-ai-coding-all-in
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)：Reference MCP servers
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)：Curated list of MCP servers
 - [container-use](https://github.com/dagger/container-use)：Containerized environments for coding agents
+- [Kite](https://kite.new)：Design canvas with a hosted MCP server (https://kite.new/api/mcp); agents draw editable frames and components, copy frames as HTML, React or Tailwind
 
 ## Agent Configuration Standards
 
