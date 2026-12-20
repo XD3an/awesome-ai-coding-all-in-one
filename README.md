@@ -91,6 +91,7 @@ git clone --recurse-submodules https://github.com/XD3an/awesome-ai-coding-all-in
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)：Reference MCP servers
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)：Curated list of MCP servers
 - [container-use](https://github.com/dagger/container-use)：Containerized environments for coding agents
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Agent Configuration Standards
 
