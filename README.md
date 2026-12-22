@@ -27,6 +27,7 @@ git clone --recurse-submodules https://github.com/XD3an/awesome-ai-coding-all-in
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)：Workflows, slash commands, and templates
 - [cc-plus](https://github.com/XD3an/cc-plus)：My Claude Code plugin: skills, commands, mods, and themes
 - [ccusage](https://github.com/ryoppippi/ccusage)：Token usage and cost analysis
+- [claude-limit-saver](https://github.com/aaqilmohamedkt/claude-limit-saver)：Local Rust CLI to compress prompts/context and estimate tokens before sending to Claude (estimates only, no network/API key)
 - [happy](https://github.com/slopus/happy)：Mobile and web client for Claude Code and Codex
 
 ## Codex
