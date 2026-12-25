@@ -91,6 +91,7 @@ git clone --recurse-submodules https://github.com/XD3an/awesome-ai-coding-all-in
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers)：Reference MCP servers
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)：Curated list of MCP servers
 - [container-use](https://github.com/dagger/container-use)：Containerized environments for coding agents
+- [DESIGN:OS Studio](https://github.com/jangtrinh/design-os-studio)：Free native Rust desktop UI design editor with local .fig file compatibility, Dev Mode code export, and a 39-tool local MCP server for Claude Code, Codex, Cursor, and Gemini CLI (source-available, PolyForm Shield).
 
 ## Agent Configuration Standards
 
